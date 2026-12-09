@@ -21,6 +21,7 @@ All sites linked here are FREE to use (we list [non-free online courses on a sep
 * [Wondika](https://wondika.com) - AI-generated math story adventures for kids ages 6–11 (K–5), no ads, also available in Vietnamese
 * [Fuuvix Games](https://app.fuuvix.com/games) - 28 free maths, English, science and geography games for ages 6–16 (Class 1–10), no sign-in, no ads
 * [Space Atlas](https://saramjh.github.io/space_atlas_student/) - Free interactive astronomy learning activities about Moon phases, Earth seasons, and the scale of the universe; best explored with a parent or teacher, no sign-in
+* [ihatemath.academy](https://ihatemath.academy/games/) - 30+ free math games for ages 5–10 (K–4): times tables, adding, place value, telling time, money, fractions; printable worksheets with answer keys; no sign-in, no ads
 , adapts to each child's level
 
 ## French
