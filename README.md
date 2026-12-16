@@ -176,6 +176,7 @@ or use the simulator (Sim) in [Open Roberta Lab](https://lab.open-roberta.org)!
 
 * [Keep Talking and Nobody Explodes](https://keeptalkinggame.com)
 * [Shenzen I/O](https://www.zachtronics.com/shenzhen-io/)
+* [One loose leg](https://www.blackravenai.com/apps/circuit-quest/breadboard-basics/one-loose-leg/) - Pick one of three holes on a breadboard and trace the hidden path with a grown-up. Play online or print it. No kit or sign-in needed.
 
 ### Apps
 
