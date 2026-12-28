@@ -16,6 +16,7 @@ All sites linked here are FREE to use (we list [non-free online courses on a sep
 
 ## English only
 
+* [Petit à Petit French](https://petit-a-petit-french.pages.dev/) - Free printable beginner French booklet with English meanings and pronunciation hints, for families to practise together; five illustrated English–French stories are optional at £1.99 each.
 * [Prodigy](https://www.prodigygame.com)
 * [Brilliant.org](https://brilliant.org/)
 * [Wondika](https://wondika.com) - AI-generated math story adventures for kids ages 6–11 (K–5), no ads, also available in Vietnamese
